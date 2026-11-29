@@ -1,0 +1,11 @@
+{
+    "llm_provider": "openai",
+    "llm_config": {
+        "model": "gpt-4o-mini",
+        "temperature": 0.1
+    },
+    "api_url": "http://127.0.0.1:12088",
+    "bank_prefix": "thuir-mb-ep",
+    "recall_budget": "high",
+    "retrieve_k": 10
+}

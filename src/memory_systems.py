@@ -164,3 +164,11 @@ register(MemorySystemSpec(
     paper_name="AutoSkill",
     supports_on_policy=False,
 ))
+
+register(MemorySystemSpec(
+    name="evolving_profile",
+    solver_class="src.solver.evolving_profile.EvolvingProfileSolver",
+    config_class="src.solver.evolving_profile.EvolvingProfileAgentConfig",
+    config_file="configs/memory_systems/evolving_profile.json",
+    paper_name="Evolving Profile",
+))
